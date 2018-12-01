@@ -22,7 +22,7 @@
 * [x] Move
 * [x] IA
 * [x] Basic IA
-* [ ] Nav Agent IA
+* [x] Nav Agent IA
 * [x] Focus Player
 * [x] Attack Player
 * [ ] View in Radius (Dot)
@@ -72,7 +72,7 @@
 * [ ] Input Player name
 * [ ] Start Game
 #### In Game
-* [ ] Score Board (5 Last score)
+* [x] Score Board (5 Last score)
 * [x] Bonus Shop
 * [x] View Player Stat
 * [x] View Game Stat

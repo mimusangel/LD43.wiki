@@ -26,7 +26,7 @@
 * [x] Focus Player
 * [x] Attack Player
 * [ ] View in Radius (Dot)
-* [ ] Item Drop
+#### Item Drop
 * [ ] Life
 * [ ] Exp +
 * [ ] Stamina Regen
@@ -59,7 +59,7 @@
 * [x] Bonus: Stamina Recoverie
 #### Effect:
 * [x] Earth = dmg Sup/ dmg x1.15
-* [ ] Wind = Knockback / dmg x1
+* [x] Wind = Knockback / dmg x1
 * [x] Water = small Slow (2s)/ dmg x1
 * [x] Lighning = Rotate Dir / dmg x1
 * [x] Wood = Life Regen On Kill (1) / dmg x0.5
@@ -67,7 +67,7 @@
 * [x] Freeze slow(5s) / dmg x0.75
 * [x] Mud = poison(5s) / dmg x0.5
 * [x] Ice = lock(2s) / dmg x0.5
-* [ ] Visuel Effect
+* [x] Visuel Effect
 ### Interface:
 #### Win / Lose Menu
 * [ ] Input Player name

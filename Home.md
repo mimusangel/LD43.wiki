@@ -68,16 +68,15 @@
 * [ ] Mud = poison(5s) / dmg x0.5
 * [ ] Ice = lock(2s) / dmg x0.5
 ### Interface:
-#### Main Menu
+#### Win / Lose Menu
 * [ ] Input Player name
 * [ ] Start Game
-* [ ] Score Board (10 Last score)
 #### In Game
-* [ ] Pause Menu
-* [ ] Bonus Shop
-* [ ] View Player Stat
-* [ ] View Game Stat
-* [ ] Exit
+* [ ] Score Board (5 Last score)
+* [x] Bonus Shop
+* [x] View Player Stat
+* [x] View Game Stat
+* [x] Exit
 * [x] Life
 * [x] Power
 * [x] Spell Select

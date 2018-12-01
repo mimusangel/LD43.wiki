@@ -58,15 +58,16 @@
 * [x] Bonus: Life Recoverie Per Level UP
 * [x] Bonus: Stamina Recoverie
 #### Effect:
-* [ ] Earth = dmg Sup/ dmg x1.15
+* [x] Earth = dmg Sup/ dmg x1.15
 * [ ] Wind = Knockback / dmg x1
-* [ ] Water = small Slow (2s)/ dmg x1
-* [ ] Lighning = Rotate Dir / dmg x1
-* [ ] Wood = Life Regen On Kill (1) / dmg x0.5
-* [ ] Fire = ignite(2.5s) / dmg x0.75 (Must DPS)
-* [ ] Freeze slow(5s) / dmg x0.75
-* [ ] Mud = poison(5s) / dmg x0.5
-* [ ] Ice = lock(2s) / dmg x0.5
+* [x] Water = small Slow (2s)/ dmg x1
+* [x] Lighning = Rotate Dir / dmg x1
+* [x] Wood = Life Regen On Kill (1) / dmg x0.5
+* [x] Fire = ignite(2.5s) / dmg x0.75 (Must DPS)
+* [x] Freeze slow(5s) / dmg x0.75
+* [x] Mud = poison(5s) / dmg x0.5
+* [x] Ice = lock(2s) / dmg x0.5
+* [ ] Visuel Effect
 ### Interface:
 #### Win / Lose Menu
 * [ ] Input Player name
@@ -84,3 +85,4 @@
 * [x] Kill Count
 * [ ] Living Count
 * [x] Bar exp
+* [ ] Effect Status

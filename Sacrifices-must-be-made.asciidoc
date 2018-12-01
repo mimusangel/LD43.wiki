@@ -2,15 +2,15 @@ Sacrifices must be made
 
 Line: Blood Magic, Sacrifice life for magie
 
-***TODO:***
-**Terrain**
+TODO:
+Terrain
 [x] Terrain Base(ground)
 [ ] City 1
 [ ] City 2
 [ ] City 3
 [ ] City ...
 
-**Animation:**
+Animation:
 - Player
 	-Idle
 		[x] Simple
@@ -23,7 +23,7 @@ Line: Blood Magic, Sacrifice life for magie
 - Enemy:
 	equale to Player
 
-**Script:**
+Script:
 [x] Stat Entity (Player or Enemy)
 [x] Move
 [x] IA
@@ -37,7 +37,7 @@ Line: Blood Magic, Sacrifice life for magie
 		[ ] Exp +
 		[ ] Stamina Regen
 
-**Player Stats:**
+Player Stats:
 [x] Life (Life Max = Power)
 [x] Power (DPS and Defense)
 	[x] DPS per attack = Random(Power 0.25) + (Power * 0.5)
@@ -71,7 +71,7 @@ Line: Blood Magic, Sacrifice life for magie
 [x] Bonus: Life Recoverie Per Level UP
 [x] Bonus: Stamina Recoverie
 
-**Effect:**
+Effect:
 	[ ] Earth = dmg Sup/ dmg x1.15
 	[ ] Wind = Knockback / dmg x1
 	[ ] Water = small Slow (2s)/ dmg x1
@@ -82,7 +82,7 @@ Line: Blood Magic, Sacrifice life for magie
 	[ ] Mud = poison(5s) / dmg x0.5
 	[ ] Ice = lock(2s) / dmg x0.5
 
-**Interface:**
+Interface:
 [ ] Main Menu
 	[ ] Input Player name
 	[ ] Start Game

@@ -5,10 +5,10 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 ## TODO:
 ### Terrain
 * [x] Terrain Base(ground)
-* [ ] City 1
-* [ ] City 2
-* [ ] City 3
-* [ ] City...
+* [x] City 1
+* [x] City 2
+* [x] City 3
+* [x] City...
 ### Animation:
 #### Entity
 ##### Idle
@@ -28,10 +28,6 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Focus Player
 * [x] Attack Player
 * [ ] View in Radius (Dot)
-#### Item Drop
-* [ ] Life
-* [ ] Exp +
-* [ ] Stamina Regen
 ### Player Stats:
 * [x] Life (Life Max = Power)
 * [x] Power (DPS and Defense)
@@ -72,8 +68,8 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Visuel Effect
 ### Interface:
 #### Win / Lose Menu
-* [ ] Input Player name
-* [ ] Start Game
+* [x] Input Player name
+* [x] Start Game
 #### In Game
 * [x] Score Board (5 Last score)
 * [x] Bonus Shop
@@ -85,6 +81,6 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Spell Select
 * [x] Stamina
 * [x] Kill Count
-* [ ] Living Count
+* [x] Living Count
 * [x] Bar exp
 * [ ] Effect Status

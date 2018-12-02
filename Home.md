@@ -90,4 +90,6 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Effect Status
 #### Sound
 * [ ] Call Spell
-* [ ] Fire Spell 
+* [ ] Fire Spell
+* [ ] Level Up
+* [ ] Hit

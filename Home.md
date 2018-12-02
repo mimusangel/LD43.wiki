@@ -31,7 +31,7 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Nav Agent IA
 * [x] Focus Player
 * [x] Attack Player
-* [ ] View in Radius (Dot)
+* [x] View in Radius (Dot)
 ### Player Stats:
 * [x] Life (Life Max = Power)
 * [x] Power (DPS and Defense)
@@ -87,4 +87,7 @@ Our world has become a bloodbath, the sacrifice of his health to cast more and m
 * [x] Kill Count
 * [x] Living Count
 * [x] Bar exp
-* [ ] Effect Status
+* [x] Effect Status
+#### Sound
+* [ ] Call Spell
+* [ ] Fire Spell 

@@ -1,5 +1,7 @@
 # Sacrifices must be made
 **Line:** Blood Magic, Sacrifice life for magie
+## "Story"
+Our world has become a bloodbath, the sacrifice of his health to cast more and more powerful spells has allowed the discovery of power. The more magic is used to sacrifice another magic user, the more power grows ... Gets the power to dominate the world.
 ## TODO:
 ### Terrain
 * [x] Terrain Base(ground)
